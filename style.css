@@ -47,9 +47,9 @@ footer a.foo:active {
     background: linear-gradient(
         45deg,
         #667eea,
-        #764ba2,
-        #90489e,
-        #815fc0
+        #66cddd,
+        #5095b0,
+        #72ace2
     );
     z-index: -1;
     border-radius: 12px;
