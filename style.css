@@ -62,3 +62,8 @@ footer a.foo:active {
     box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
     overflow: hidden;
 }
+a:hover {
+    color: #ff6b6b;
+    text-shadow: 0 0 8px rgba(255, 107, 107, 0.6);
+    transition: text-shadow 0.3s ease, color 0.3s ease;
+}
