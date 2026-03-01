@@ -57,7 +57,7 @@ footer a.foo:active {
     opacity: 0.6;
 }
 #table {
-    border: 3px double #667eea;
+    border: 3px double #030304;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
     overflow: hidden;
