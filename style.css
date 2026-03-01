@@ -33,3 +33,26 @@ footer a.foo:active {
     border-radius: 4px;
     text-decoration: none;
 }
+#table {
+    position: relative;
+}
+
+#table::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(
+        45deg,
+        #667eea,
+        #764ba2,
+        #e74c3c,
+        #f39c12
+    );
+    z-index: -1;
+    border-radius: 12px;
+    filter: blur(8px);
+    opacity: 0.6;
+}
